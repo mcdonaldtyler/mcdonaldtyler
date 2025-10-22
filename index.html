@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mc Donald Tyler — Attorney at Law | Malibu, CA</title>
+
+  <!-- Link to CSS (matches your folder name exactly: CSS/) -->
+  <link rel="stylesheet" href="CSS/style.css" />
+
+  <!-- Fonts (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">Mc Donald Tyler, Esq.</div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#practice">Practice Areas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="images/hero-office.jpeg" alt="Law office background" class="hero-bg" loading="lazy">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <img src="images/tyler.jpeg" alt="Mc Donald Tyler" class="hero-profile" loading="lazy">
+      <h1>Mc Donald Tyler, Esq.</h1>
+      <p class="subtitle">Trusted Legal Expertise in Malibu, California — Inheritance • Marriage Certification • Financial Law</p>
+      <a class="btn" href="#contact">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about container">
+    <h2>About Me</h2>
+    <p>I'm a licensed California attorney based in Malibu, specializing in inheritance law, marriage certification, and financial legal services. I provide clear, compassionate counsel and strong advocacy for individuals and families.</p>
+  </section>
+
+  <!-- PRACTICE AREAS -->
+  <section id="practice" class="practice container">
+    <h2>Practice Areas</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="images/inheritance-law.jpeg" alt="Inheritance law" loading="lazy">
+        <div class="card-body">
+          <h3>Inheritance Law</h3>
+          <p>Wills, estate planning, probate, and trust administration — protecting family assets and legacies.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/marriage-law.jpeg" alt="Marriage certification" loading="lazy">
+        <div class="card-body">
+          <h3>Marriage Certification</h3>
+          <p>Assistance with marriage certificates, documentation, and legal recognition under California law.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/financial-law.jpeg" alt="Financial legal services" loading="lazy">
+        <div class="card-body">
+          <h3>Financial Law</h3>
+          <p>Contract review, funds management, financial disputes, and asset protection strategies.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container">
+    <h2>Contact</h2>
+
+    <form id="contactForm" class="contact-form" novalidate>
+      <input name="name" type="text" placeholder="Your name" required>
+      <input name="email" type="email" placeholder="Your email" required>
+      <textarea name="message" placeholder="Your message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div class="contact-details">
+      <p><strong>Phone:</strong> (706) 202-3324</p>
+      <p><strong>Email:</strong> <a href="mailto:mcdonaldtylerd@gmail.com">mcdonaldtylerd@gmail.com</a></p>
+      <p><strong>Office:</strong> Malibu, California</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="copyright">© <span id="year"></span> Mc Donald Tyler — Attorney at Law</p>
+    </div>
+  </footer>
+
+  <!-- Link to JS (matches your folder name exactly: js/) -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
